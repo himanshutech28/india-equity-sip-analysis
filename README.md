@@ -8,7 +8,7 @@ How much did the valuation date matter for a ₹5,000 monthly NIFTY 50 TRI SIP? 
 
 ![India Equity and SIP dashboard overview](screenshots/01_Overview.png)
 
-[View the full five-page dashboard PDF](dashboard/India_Equity_Portfolio.pdf)
+[Download the five-page dashboard PDF](dashboard/India_Equity_Portfolio.pdf?raw=true)
 
 ## How to read the project
 
