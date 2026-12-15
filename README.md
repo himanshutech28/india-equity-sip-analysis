@@ -8,7 +8,9 @@ How much did the valuation date matter for a ₹5,000 monthly NIFTY 50 TRI SIP? 
 
 ![India Equity and SIP dashboard overview](screenshots/01_Overview.png)
 
-[Download the five-page dashboard PDF](dashboard/India_Equity_Portfolio.pdf?raw=true)
+[Download the interactive Power BI dashboard (.pbix)](dashboard/India_Equity_Portfolio.pbix?raw=true)
+
+Open the downloaded file in Power BI Desktop on Windows to use the slicers.
 
 ## How to read the project
 
