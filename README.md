@@ -18,7 +18,7 @@ The Power BI dashboard presents the scenarios, sector returns and industry SIP t
 
 ### Rebuild from daily market data
 
-Daily vendor price files stay local. For an optional rebuild, obtain the seven annual TRI CSVs from NSE Indices with Date and Total Returns Index columns. Save them as local/data/nifty_tri_2020.csv through nifty_tri_2026.csv, ending 30 November 2026. Create local/data/ under the repository root first. For stocks, obtain the matching NIFTY 50 constituent snapshot from [NSE Indices](https://www.niftyindices.com/indices/equity/broad-based-indices/NIFTY-50) and save it as local/data/nifty50_constituents.csv with Symbol and Industry columns. A newer list may yield different stocks. The stock script requests adjusted prices through yfinance. Use sources you have permission to access. Run these commands from the repository root in PowerShell.
+Daily vendor price files stay local. For an optional rebuild, obtain the seven annual TRI CSVs from NSE Indices with Date and Total Returns Index columns. Save them as local/data/nifty_tri_2020.csv through nifty_tri_2026.csv, ending 30 November 2026. Create local/data/ under the repository root first. For stocks, obtain the matching NIFTY 50 constituent snapshot from [NSE Indices](https://www.niftyindices.com/indices/equity/broad-based-indices) and save it as local/data/nifty50_constituents.csv with Symbol and Industry columns. A newer list may yield different stocks. The stock script requests adjusted prices through yfinance. Use sources you have permission to access. Run these commands from the repository root in PowerShell.
 
 ```powershell
 python -m pip install -r requirements.txt
