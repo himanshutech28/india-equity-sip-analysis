@@ -4,6 +4,12 @@
 
 How much did the valuation date matter for a ₹5,000 monthly NIFTY 50 TRI SIP? I compared six January starts, 2020 through 2025, against an illustrative 7% p.a. benchmark. Five scenarios trailed at the October 2026 close. All six led by 30 November. The January 2024 case led by only ₹391, with a 7.14% XIRR.
 
+## Dashboard preview
+
+![India Equity and SIP dashboard overview](screenshots/01_Overview.png)
+
+[View the full five-page dashboard PDF](dashboard/India_Equity_Portfolio.pdf)
+
 ## How to read the project
 
 The Power BI dashboard presents the scenarios, sector returns and industry SIP trends. This repository shares the calculation scripts and SQLite queries. The report and source datasets stay local. The Python scripts calculate the scenarios. SQL checks the results separately from Power BI.
